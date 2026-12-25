@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   output: "export",
   // cacheComponents: true,
-  partialPrefetching: true,
+  // partialPrefetching: true,
   images: { unoptimized: true },
   turbopack: {
     rules: {
