@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import LocalFont from "next/font/local";
+import { cn } from "@/lib/utils";
 
 const dastkhatBar = LocalFont({
   src: "../public/assets/fonts/DastkhatBar-Variable.woff2",
@@ -17,7 +18,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="fa"
       dir="rtl"
-      className={`${dastkhatBar.className} h-full antialiased`}
+      className={cn(
+        "h-full",
+        "antialiased",
+        dastkhatBar.className,
+        "font-sans",
+      )}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

@@ -19,7 +19,7 @@ const skills: { icon: string; name: string }[] = [
 export default function Skills() {
   return (
     <section className="space-y-4">
-      <h2 className="font-bold text-2xl">مهارت ها</h2>
+      <h2 className="font-bold text-3xl">مهارت ها</h2>
       <p>
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده
         از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و
@@ -32,7 +32,7 @@ export default function Skills() {
         رسد و زمان مورد نیاز شامل حروفچینی دستاوردهای اصلی، و جوابگوی سوالات
         پیوسته اهل دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.
       </p>
-      <ul className="flex gap-4 py-2">
+      <ul className="flex gap-2 py-2 flex-wrap">
         {skills.map(({ name, icon }) => {
           return (
             <li key={name}>
